@@ -195,6 +195,11 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
 .svc-media .acr small{font-size:12px;font-weight:400;letter-spacing:0;color:var(--cs-grey)}
 .svc-media .scroll-box{height:520px;overflow-y:auto;border-radius:8px;background:var(--white)}
 .svc-media .site-link{border-radius:8px}
+.swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sw{aspect-ratio:4/3;border-radius:8px;padding:clamp(12px,2vw,20px);display:flex;flex-direction:column;justify-content:flex-end;gap:2px;color:#fff;font-size:13px}
+.sw b{font-weight:500;font-size:15px}
+.sw span{opacity:.75}
+.svc-media.even img{aspect-ratio:4/3;object-fit:cover}
 
 @media (max-width:860px){
   .cs-head,.cs-grid{grid-template-columns:1fr;gap:24px}
@@ -299,12 +304,16 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
   <!-- GALLERY -->
   <section class="cs-gallery" aria-label="Gallery">
     <div class="cs-track" id="track">
-      <button class="cs-shot wide" data-g="0"><img src="https://framerusercontent.com/images/N0LShu4ApUKZru8U10OdJcDKKgI.jpeg?scale-down-to=2048" alt="The Sportico World Summit main hall in Doha, with carved arches and lounge seating" loading="lazy"></button>
-      <button class="cs-shot tall" data-g="1"><img src="https://framerusercontent.com/images/AqLQb3Xb0Op50ECBSKY7gHNqRcg.png?scale-down-to=2048" alt="The Sportico World Summit mark glowing through warm light" loading="lazy"></button>
-      <button class="cs-shot wide" data-g="2"><img src="https://framerusercontent.com/images/dORgY11EdTnpTu0thBLG6nu68Dw.png?scale-down-to=2048" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy"></button>
-      <button class="cs-shot tall" data-g="3"><img src="https://framerusercontent.com/images/SkM9KwHdWxWelqQ5z17suKhXE.png?scale-down-to=2048" alt="A living green corridor carrying the Sportico mark" loading="lazy"></button>
-      <button class="cs-shot wide" data-g="4"><img src="https://framerusercontent.com/images/lfRyiRoyVSfjfadd9pagdTo8FHc.png?scale-down-to=2048" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy"></button>
-      <button class="cs-shot wide" data-g="5"><img src="https://framerusercontent.com/images/ii8zVRlKEkp0BvWM58PAZZHQUW0.png?scale-down-to=2048" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="0"><img src="assets/sportico/main-hall.jpg" alt="The Sportico World Summit main hall in Doha, with carved arches and lounge seating" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="1"><img src="assets/sportico/vip-tickets.jpg" alt="Sportico World Summit VIP, Main Hall and Balcony tickets" loading="lazy"></button>
+      <button class="cs-shot tall" data-g="2"><img src="assets/sportico/mark-glow.jpg" alt="The Sportico World Summit mark glowing through warm light" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="3"><img src="assets/sportico/majlis-lounge.jpg" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="4"><img src="assets/sportico/name-tag.jpg" alt="A Sportico World Summit name badge on a branded lanyard" loading="lazy"></button>
+      <button class="cs-shot tall" data-g="5"><img src="assets/sportico/green-corridor.jpg" alt="A living green corridor carrying the Sportico mark" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="6"><img src="assets/sportico/wristband.jpg" alt="A Sportico World Summit guest wristband" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="7"><img src="assets/sportico/arena-screen.jpg" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="8"><img src="assets/sportico/program.jpg" alt="The Sportico World Summit program in its branded folder" loading="lazy"></button>
+      <button class="cs-shot wide" data-g="9"><img src="assets/sportico/wayfinding.jpg" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy"></button>
     </div>
     <div class="cs-gallery-cta"><button class="cs-pill" data-open="galSheet">Explore the gallery <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M7 1h4v4M11 1 7 5M5 11H1V7M1 11l4-4"/></svg></button></div>
   </section>
@@ -312,7 +321,7 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
   <!-- META + STORY -->
   <div class="cs-wrap cs-grid">
     <dl class="cs-meta reveal">
-      <div><dt>Services</dt><dd>Event Production<br>Branding<br>Video Production</dd></div>
+      <div><dt>Services</dt><dd>Event Production<br>Branding</dd></div>
       <div><dt>Sector</dt><dd>Sports Business</dd></div>
       <div><dt>Location</dt><dd>Doha, Qatar</dd></div>
     </dl>
@@ -333,9 +342,9 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
       <h2 class="cs-title">Event Production</h2>
       <p class="cs-body">Three days in Doha, designed down to the last arch.</p>
       <div class="fan" data-open="eventSheet" role="button" tabindex="0" aria-label="Explore Event Production">
-        <div class="f3"><img src="https://framerusercontent.com/images/SkM9KwHdWxWelqQ5z17suKhXE.png?scale-down-to=2048" alt="" loading="lazy" style="object-position:center"></div>
-        <div class="f2"><img src="https://framerusercontent.com/images/dORgY11EdTnpTu0thBLG6nu68Dw.png?scale-down-to=2048" alt="" loading="lazy" style="object-position:center"></div>
-        <div class="f1"><img src="https://framerusercontent.com/images/N0LShu4ApUKZru8U10OdJcDKKgI.jpeg?scale-down-to=2048" alt="" loading="lazy" style="object-position:center"></div>
+        <div class="f3"><img src="assets/sportico/green-corridor.jpg" alt="" loading="lazy" style="object-position:center"></div>
+        <div class="f2"><img src="assets/sportico/majlis-lounge.jpg" alt="" loading="lazy" style="object-position:center"></div>
+        <div class="f1"><img src="assets/sportico/main-hall.jpg" alt="" loading="lazy" style="object-position:center"></div>
       </div>
       <button class="cs-pill" data-open="eventSheet">Explore Event Production <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M7 1h4v4M11 1 7 5M5 11H1V7M1 11l4-4"/></svg></button>
     </article>
@@ -343,9 +352,9 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
       <h2 class="cs-title">Branding</h2>
       <p class="cs-body">A signature identity, made to look at home on a world stage.</p>
       <div class="fan" data-open="brandSheet" role="button" tabindex="0" aria-label="Explore Branding">
-        <div class="f3"><img src="https://framerusercontent.com/images/ii8zVRlKEkp0BvWM58PAZZHQUW0.png?scale-down-to=2048" alt="" loading="lazy" style="object-position:center"></div>
-        <div class="f2"><img src="https://framerusercontent.com/images/lfRyiRoyVSfjfadd9pagdTo8FHc.png?scale-down-to=2048" alt="" loading="lazy" style="object-position:center"></div>
-        <div class="f1"><img src="https://framerusercontent.com/images/AqLQb3Xb0Op50ECBSKY7gHNqRcg.png?scale-down-to=2048" alt="" loading="lazy" style="object-position:center"></div>
+        <div class="f3"><img src="assets/sportico/mark-glow.jpg" alt="" loading="lazy" style="object-position:center"></div>
+        <div class="f2"><img src="assets/sportico/wristband.jpg" alt="" loading="lazy" style="object-position:center"></div>
+        <div class="f1"><img src="assets/sportico/vip-tickets.jpg" alt="" loading="lazy" style="object-position:center"></div>
       </div>
       <button class="cs-pill" data-open="brandSheet">Explore Branding <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M7 1h4v4M11 1 7 5M5 11H1V7M1 11l4-4"/></svg></button>
     </article>
@@ -417,7 +426,7 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
           </div>
         </div>
       </div>
-      <div class="cta-photo reveal"><img src="https://framerusercontent.com/images/dORgY11EdTnpTu0thBLG6nu68Dw.png?scale-down-to=2048" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy"></div>
+      <div class="cta-photo reveal"><img src="assets/sportico/majlis-lounge.jpg" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy"></div>
     </div>
   </section>
 </main>
@@ -435,7 +444,7 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
   <div class="sheet-in">
     <p class="lead-p">Sportico was known for breaking sports business news. In Doha, it set out to become the place where that news gets made, and the room had to say so <span class="serif">before anyone spoke.</span></p>
     <p class="cs-body"><b>Turn a newsroom into a host.</b> Bring leaders from sport, media, politics and investment together, and give them a reason to come back.</p>
-    <p class="cs-body"><b>Give the summit a signature.</b> A mark, a palette and type of its own, so every screen, sign and stage read as one experience.</p>
+    <p class="cs-body"><b>Give the summit a signature.</b> A mark drawn in Kufic Arabic script, a palette of red, black and gold, and type of its own, so every ticket, screen, sign and stage read as one experience.</p>
     <p class="cs-body"><b>Let Qatar be felt in every room.</b> Majlis lounges under woven canopies, carved arches and a living green corridor brought Qatari culture onto an international stage.</p>
     <p class="cs-body"><b>Point every step.</b> Arrival routes, wayfinding and stage design kept a small room of very big names moving, from the conference hall to the arena.</p>
     <p class="cs-body"><b>The room.</b> Seventy-five guests over three days, including Barack Obama, Tony Blair, Joe Tsai, Ari Emanuel, Magic Johnson and Ryan Reynolds, with Lang Lang playing at the Museum of Islamic Art.</p>
@@ -446,12 +455,16 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
 <div class="sheet gal-sheet" id="galSheet" role="dialog" aria-modal="true" aria-label="Gallery">
   <button class="sheet-x" aria-label="Close">&#10005;</button>
   <div class="sheet-in wide">
-    <img id="g0" src="https://framerusercontent.com/images/N0LShu4ApUKZru8U10OdJcDKKgI.jpeg?scale-down-to=2048" alt="The Sportico World Summit main hall in Doha, with carved arches and lounge seating" loading="lazy">
-    <img id="g1" src="https://framerusercontent.com/images/AqLQb3Xb0Op50ECBSKY7gHNqRcg.png?scale-down-to=2048" alt="The Sportico World Summit mark glowing through warm light" loading="lazy">
-    <img id="g2" src="https://framerusercontent.com/images/dORgY11EdTnpTu0thBLG6nu68Dw.png?scale-down-to=2048" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy">
-    <img id="g3" src="https://framerusercontent.com/images/SkM9KwHdWxWelqQ5z17suKhXE.png?scale-down-to=2048" alt="A living green corridor carrying the Sportico mark" loading="lazy">
-    <img id="g4" src="https://framerusercontent.com/images/lfRyiRoyVSfjfadd9pagdTo8FHc.png?scale-down-to=2048" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy">
-    <img id="g5" src="https://framerusercontent.com/images/ii8zVRlKEkp0BvWM58PAZZHQUW0.png?scale-down-to=2048" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy">
+    <img id="g0" src="assets/sportico/main-hall.jpg" alt="The Sportico World Summit main hall in Doha, with carved arches and lounge seating" loading="lazy">
+    <img id="g1" src="assets/sportico/vip-tickets.jpg" alt="Sportico World Summit VIP, Main Hall and Balcony tickets" loading="lazy">
+    <img id="g2" src="assets/sportico/mark-glow.jpg" alt="The Sportico World Summit mark glowing through warm light" loading="lazy">
+    <img id="g3" src="assets/sportico/majlis-lounge.jpg" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy">
+    <img id="g4" src="assets/sportico/name-tag.jpg" alt="A Sportico World Summit name badge on a branded lanyard" loading="lazy">
+    <img id="g5" src="assets/sportico/green-corridor.jpg" alt="A living green corridor carrying the Sportico mark" loading="lazy">
+    <img id="g6" src="assets/sportico/wristband.jpg" alt="A Sportico World Summit guest wristband" loading="lazy">
+    <img id="g7" src="assets/sportico/arena-screen.jpg" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy">
+    <img id="g8" src="assets/sportico/program.jpg" alt="The Sportico World Summit program in its branded folder" loading="lazy">
+    <img id="g9" src="assets/sportico/wayfinding.jpg" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy">
   </div>
 </div>
 
@@ -462,13 +475,13 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
     <p class="cs-body intro">Three days in Doha, designed down to the last arch.</p>
 
     <div class="svc-item"><h4>The halls</h4><p class="cs-body">Carved arches, soft light and lounge seating made a conference hall feel like a private majlis, built for conversations that matter.</p></div>
-    <div class="svc-media"><img src="https://framerusercontent.com/images/N0LShu4ApUKZru8U10OdJcDKKgI.jpeg?scale-down-to=2048" alt="The Sportico World Summit main hall in Doha, with carved arches and lounge seating" loading="lazy"><img src="https://framerusercontent.com/images/dORgY11EdTnpTu0thBLG6nu68Dw.png?scale-down-to=2048" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy"></div>
+    <div class="svc-media"><img src="assets/sportico/main-hall.jpg" alt="The Sportico World Summit main hall in Doha, with carved arches and lounge seating" loading="lazy"><img src="assets/sportico/majlis-lounge.jpg" alt="A majlis lounge under woven canopies at the Sportico World Summit" loading="lazy"></div>
 
     <div class="svc-item"><h4>The arrival</h4><p class="cs-body">A living green corridor carried guests in, with clear wayfinding to every room, so the only thing anyone had to think about was who they would meet.</p></div>
-    <div class="svc-media two"><img src="https://framerusercontent.com/images/SkM9KwHdWxWelqQ5z17suKhXE.png?scale-down-to=2048" alt="A living green corridor carrying the Sportico mark" loading="lazy"><img src="https://framerusercontent.com/images/ii8zVRlKEkp0BvWM58PAZZHQUW0.png?scale-down-to=2048" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy"></div>
+    <div class="svc-media two"><img src="assets/sportico/green-corridor.jpg" alt="A living green corridor carrying the Sportico mark" loading="lazy"><img src="assets/sportico/wayfinding.jpg" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy"></div>
 
     <div class="svc-item"><h4>The arena</h4><p class="cs-body">From the conference stage to an equestrian arena under the night sky, every setting carried the summit.</p></div>
-    <div class="svc-media"><img src="https://framerusercontent.com/images/lfRyiRoyVSfjfadd9pagdTo8FHc.png?scale-down-to=2048" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy"></div>
+    <div class="svc-media"><img src="assets/sportico/arena-screen.jpg" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy"></div>
   </div>
 </div>
 
@@ -478,11 +491,32 @@ body.sheet-open .nav{opacity:0;pointer-events:none}
     <h2 class="cs-title">Branding</h2>
     <p class="cs-body intro">A signature identity, made to look at home on a world stage.</p>
 
-    <div class="svc-item"><h4>The mark</h4><p class="cs-body">A signature mark, palette and type for the summit, polished enough for a room of world leaders and warm enough for Doha.</p></div>
-    <div class="svc-media"><img src="https://framerusercontent.com/images/AqLQb3Xb0Op50ECBSKY7gHNqRcg.png?scale-down-to=2048" alt="The Sportico World Summit mark glowing through warm light" loading="lazy"></div>
+    <div class="svc-item"><h4>The mark</h4><p class="cs-body">We took the essence of the Sportico mark, its mix of round and sharp, and drew it in Kufic Arabic script for a touch of majesty. It holds up in red, black, white and gold, from a lanyard to an arena screen.</p></div>
+    <div class="svc-media two even"><img src="assets/sportico/logo.jpg" style="object-fit:contain;background:#fff" alt="The Sportico World Summit logo, the mark beside the wordmark" loading="lazy"><img src="assets/sportico/mark-versions.jpg" alt="The Sportico World Summit mark in white on black, black on white and white on red" loading="lazy"></div>
+
+    <div class="svc-item"><h4>Colour and type</h4><p class="cs-body">Sportico red, deep black and a warm gold. Termina sets the titles with confidence, and Poppins keeps everything else clear.</p></div>
+    <div class="svc-media">
+      <div class="swatches">
+        <div class="sw" style="background:#B22A2D"><b>Sportico Red</b><span>#B22A2D</span></div>
+        <div class="sw" style="background:#000"><b>Black</b><span>#000000</span></div>
+        <div class="sw" style="background:linear-gradient(90deg,#C4A66C,#A88B52,#8D7139)"><b>Gold</b><span>#C4A66C</span></div>
+      </div>
+      <img src="assets/sportico/typography.jpg" alt="Termina for titles and Poppins for body text, in white on black" loading="lazy">
+    </div>
+
+    <div class="svc-item"><h4>The pattern</h4><p class="cs-body">Cut from the mark itself, the pattern runs across tickets, lanyards, folders and signs, so the summit is recognisable from a single strip.</p></div>
+    <div class="svc-media"><img src="assets/sportico/pattern.jpg" alt="The Sportico World Summit pattern in red on white and gold on black" loading="lazy"></div>
+
+    <div class="svc-item"><h4>Guest passes</h4><p class="cs-body">VIP tickets, wristbands and name badges, so every guest carried the summit from the front door to the arena.</p></div>
+    <div class="svc-media"><img src="assets/sportico/vip-tickets.jpg" alt="Sportico World Summit VIP, Main Hall and Balcony tickets" loading="lazy"></div>
+    <div class="svc-media two even"><img src="assets/sportico/wristband.jpg" alt="A Sportico World Summit guest wristband" loading="lazy"><img src="assets/sportico/name-tag.jpg" alt="A Sportico World Summit name badge on a branded lanyard" loading="lazy"></div>
+
+    <div class="svc-item"><h4>In print</h4><p class="cs-body">Programs, letterheads, business cards and envelopes, all from one system, so even the paperwork felt like the summit.</p></div>
+    <div class="svc-media two"><img src="assets/sportico/program.jpg" alt="The Sportico World Summit program in its branded folder" loading="lazy"><img src="assets/sportico/letterhead.jpg" alt="A Sportico World Summit folder and letterhead" loading="lazy"></div>
+    <div class="svc-media"><img src="assets/sportico/stationery.jpg" alt="Sportico World Summit business cards, envelopes, folder, name badges and signage" loading="lazy"></div>
 
     <div class="svc-item"><h4>On every surface</h4><p class="cs-body">Screens, signs and stages spoke with one voice, from the arena to the smallest direction board.</p></div>
-    <div class="svc-media two"><img src="https://framerusercontent.com/images/ii8zVRlKEkp0BvWM58PAZZHQUW0.png?scale-down-to=2048" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy"><img src="https://framerusercontent.com/images/lfRyiRoyVSfjfadd9pagdTo8FHc.png?scale-down-to=2048" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy"></div>
+    <div class="svc-media two"><img src="assets/sportico/wayfinding.jpg" alt="Sportico World Summit wayfinding pointing guests to meeting rooms and restaurants" loading="lazy"><img src="assets/sportico/arena-screen.jpg" alt="The Sportico World Summit screen over an equestrian arena at night" loading="lazy"></div>
   </div>
 </div>
 
